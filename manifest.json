@@ -7,10 +7,10 @@
   "board.enc",
   "manifest.json"
  ],
- "created": "2026-12-31 20:33:10 +0800",
- "data_time": "2026-12-31 20:19",
- "plain_bytes": 501667,
- "blob_bytes": 88682,
- "plain_sha256": "cdcc71c377722b6f093ba113551f74c9326195f46ff0ecfe5eb42d620910ab07",
- "blob_sha256": "37027b4fecfa930793f7c5d0e265d1d6c1110fe7dee2e80317593f63c3efa5c2"
+ "created": "2026-12-31 23:17:05 +0800",
+ "data_time": "2026-12-31 23:13",
+ "plain_bytes": 401961,
+ "blob_bytes": 83568,
+ "plain_sha256": "4c10366d7b7faa77b036785aebb87921679cc06d776516c7993e960012e61682",
+ "blob_sha256": "51721f75f35b8b0c5b4b8ba9f3f0e5b0c3074fc4d07abf9fd574dc0b36d623af"
 }
