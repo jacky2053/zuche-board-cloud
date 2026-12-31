@@ -1,0 +1,16 @@
+{
+ "format": "ZUCHE-BOARD-ENC-v1",
+ "note": "加密脱敏快照（仅密文，无口令不可解密）。读取端：加密同步/read_cloud.py 或 Windows 云端看板安装包。",
+ "repo": "jacky2053/zuche-board-cloud",
+ "branch": "main",
+ "files": [
+  "board.enc",
+  "manifest.json"
+ ],
+ "created": "2026-12-31 20:33:10 +0800",
+ "data_time": "2026-12-31 20:19",
+ "plain_bytes": 501667,
+ "blob_bytes": 88682,
+ "plain_sha256": "cdcc71c377722b6f093ba113551f74c9326195f46ff0ecfe5eb42d620910ab07",
+ "blob_sha256": "37027b4fecfa930793f7c5d0e265d1d6c1110fe7dee2e80317593f63c3efa5c2"
+}
