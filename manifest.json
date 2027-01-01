@@ -5,6 +5,7 @@
  "branch": "main",
  "files": [
   "board.enc",
+  "findcar.enc",
   "manifest.json"
  ],
  "created": "2026-12-31 23:17:05 +0800",
@@ -12,5 +13,15 @@
  "plain_bytes": 401961,
  "blob_bytes": 83568,
  "plain_sha256": "4c10366d7b7faa77b036785aebb87921679cc06d776516c7993e960012e61682",
- "blob_sha256": "51721f75f35b8b0c5b4b8ba9f3f0e5b0c3074fc4d07abf9fd574dc0b36d623af"
+ "blob_sha256": "51721f75f35b8b0c5b4b8ba9f3f0e5b0c3074fc4d07abf9fd574dc0b36d623af",
+ "findcar": {
+  "file": "findcar.enc",
+  "note": "找车查询离线页（数据内嵌，仅密文上云；Windows 端 read_cloud.py --findcar 解密打开）",
+  "data_time": "2027-01-01 17:14",
+  "created": "2027-01-01 17:15:50 +0800",
+  "plain_bytes": 1335689,
+  "blob_bytes": 187449,
+  "plain_sha256": "44b23a04a10ea71042caa2855acbbea312cb919e56f2b2861c6fca44c4e40b18",
+  "blob_sha256": "2e04779b096d97227e119ced2de5ac143e55fe97202999443bacd6ab9c937939"
+ }
 }
