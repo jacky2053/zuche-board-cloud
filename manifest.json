@@ -8,12 +8,12 @@
   "findcar.enc",
   "manifest.json"
  ],
- "created": "2026-12-31 23:17:05 +0800",
- "data_time": "2026-12-31 23:13",
- "plain_bytes": 401961,
- "blob_bytes": 83568,
- "plain_sha256": "4c10366d7b7faa77b036785aebb87921679cc06d776516c7993e960012e61682",
- "blob_sha256": "51721f75f35b8b0c5b4b8ba9f3f0e5b0c3074fc4d07abf9fd574dc0b36d623af",
+ "created": "2027-01-01 17:17:50 +0800",
+ "data_time": "2027-01-01 17:03",
+ "plain_bytes": 464718,
+ "blob_bytes": 87478,
+ "plain_sha256": "221c77e72c96402aba959006f22515b5afd68b7d51baa63943a11f74cc40cd11",
+ "blob_sha256": "535e242971ebd3fa4d83eec173dfe6b87a470b0e4609df20560272589e592863",
  "findcar": {
   "file": "findcar.enc",
   "note": "找车查询离线页（数据内嵌，仅密文上云；Windows 端 read_cloud.py --findcar 解密打开）",
